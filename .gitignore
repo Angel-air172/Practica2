@@ -1,0 +1,12 @@
+# Editor y sistema operativo
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Archivos temporales y secretos locales
+*.log
+.env
+.env.*
+!.env.example
